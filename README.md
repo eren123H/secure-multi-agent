@@ -12,9 +12,9 @@ CSV → Veri Kâşifi → Görselleştirme Uzmanı → Kalite Kontrol Editörü 
 
 Ajanlar veriyi kendileri okumaz. Her ajan Python kodu yazar, kod Docker kutusunda çalışır, ajan sadece kodun çıktısını (özet istatistikler, hata mesajları) görür. Böylece:
 
-- Hesaplamaları dil modeli değil Python yapar, sayılar doğru olur.
+- Hesaplamaları dil modeli değil Python yapar; sayılar tahmin edilmez, hesaplanır.
 - Büyük veri setleri de modelin token limitine sığar.
-- Ham veri bilgisayardan dışarı çıkmaz, modele sadece özetler gider.
+- Modele ham veri değil, kodun yazdırdığı özetler gider.
 
 ## Ekip
 
@@ -94,15 +94,7 @@ secure-multi-agent/
 ├── ekip/
 │   ├── main.py          # Ajanlar, görevler, ekip ve kullanım raporu
 │   └── python_araci.py  # Ajanların kodunu Docker'da çalıştıran araç
-├── veri/                # CSV dosyaları (GitHub'a yüklenmez)
-├── cikti/               # Grafikler ve pano (GitHub'a yüklenmez)
-└── docs/ornek-cikti/    # README'deki örnek grafikler
+├── veri/                # Analiz edilecek CSV dosyaları buraya konur
+├── cikti/               # Grafikler ve pano burada oluşur
+└── docs/ornek-cikti/    # Örnek çıktı bölümündeki grafikler
 ```
-
-## Yol haritası
-
-- [x] Veri keşfi, otomatik grafikler ve HTML pano
-- [x] Kalite kontrol ajanı ve ajan bazında kullanım raporu
-- [ ] Makine öğrenmesi ajanı (scikit-learn ile model kurup sonuçları yorumlama)
-- [ ] Etkileşimli pano ve dosya yükleme arayüzü
-- [ ] Derin öğrenme ile klasik makine öğrenmesinin karşılaştırılması
