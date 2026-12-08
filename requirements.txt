@@ -1,0 +1,7 @@
+# Docker kutusuna kurulacak Python kütüphaneleri
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+plotly

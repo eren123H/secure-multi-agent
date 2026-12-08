@@ -1,0 +1,14 @@
+# Gizli bilgiler
+.env
+
+# Python
+.venv/
+__pycache__/
+
+# Veri ve üretilen çıktılar
+veri/
+cikti/
+kullanim_raporu.csv
+
+# macOS
+.DS_Store

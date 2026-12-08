@@ -1,0 +1,9 @@
+# docker build sırasında kutuya gönderilmeyecek dosyalar
+.env
+.venv/
+veri/
+cikti/
+ekip/
+__pycache__/
+.DS_Store
+docs/
